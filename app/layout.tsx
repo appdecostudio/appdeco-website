@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: '%s · App Deco Studio',
   },
   description:
-    'App Deco Studio crafts beautiful, intuitive apps for Apple platforms. Explore Söka, Classifier, Ceramispace, and Sunwise.',
+    'App Deco Studio crafts beautiful, intuitive apps for Apple platforms. Explore Söka, Classifier, Ceramispace, Sunwise, and Sift.',
   metadataBase: new URL('https://appdeco.ca'),
   openGraph: {
     title: 'App Deco Studio',

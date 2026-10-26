@@ -30,6 +30,12 @@ const apps = [
     url: 'https://sunwise.appdeco.ca',
     iconSrc: '/images/sunwise-icon.png',
   },
+  {
+    name: 'Sift: Swipe to Clean Photos',
+    description: 'Declutter your camera roll one swipe at a time: right to keep, left to bin.',
+    url: 'https://sift.appdeco.ca',
+    iconSrc: '/images/sift-icon.png',
+  },
 ];
 
 export default function Home() {
@@ -110,7 +116,7 @@ export default function Home() {
               <h2 className="text-3xl font-semibold text-brand-cream">Our apps</h2>
               <p className="text-brand-cream/50 mt-2">Simple, beautiful tools for everyday life.</p>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {apps.map((app) => (
                 <AppCard key={app.url} {...app} />
               ))}
