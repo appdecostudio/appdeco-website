@@ -3,40 +3,8 @@ import Nav from '@/components/Nav';
 import Footer from '@/components/Footer';
 import AppCard from '@/components/AppCard';
 import BlogCard from '@/components/BlogCard';
+import { apps } from '@/lib/apps';
 import { getAllPosts } from '@/lib/posts';
-
-const apps = [
-  {
-    name: 'Söka: Bucket Lists Made Easy',
-    description: 'The easy way to manage your bucket lists and discover new goals.',
-    url: 'https://soka.appdeco.ca',
-    iconSrc: '/images/soka-icon.png',
-  },
-  {
-    name: 'Classifier: Collection Tracker',
-    description: 'Digitize your collections and take them everywhere you go.',
-    url: 'https://classifier.appdeco.ca',
-    iconSrc: '/images/classifier-icon.png',
-  },
-  {
-    name: "Ceramispace: Potter's Studio",
-    description: 'Bring your studio with you wherever you go, and take your practice to the next level.',
-    url: 'https://ceramispace.appdeco.ca',
-    iconSrc: '/images/ceramispace-icon.png',
-  },
-  {
-    name: 'Sunwise: UV Index & Sunburn',
-    description: 'A UV forecast for your skin, hourly and 7-day, on iPhone, iPad and Apple Watch.',
-    url: 'https://sunwise.appdeco.ca',
-    iconSrc: '/images/sunwise-icon.png',
-  },
-  {
-    name: 'Sift: Swipe to Clean Photos',
-    description: 'Declutter your camera roll one swipe at a time: right to keep, left to bin.',
-    url: 'https://sift.appdeco.ca',
-    iconSrc: '/images/sift-icon.png',
-  },
-];
 
 export default function Home() {
   const recentPosts = getAllPosts().slice(0, 3);
@@ -118,7 +86,13 @@ export default function Home() {
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {apps.map((app) => (
-                <AppCard key={app.url} {...app} />
+                <AppCard
+                  key={app.url}
+                  name={app.name}
+                  description={app.description}
+                  url={app.url}
+                  iconSrc={app.iconSrc}
+                />
               ))}
             </div>
           </div>
