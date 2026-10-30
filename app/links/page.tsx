@@ -5,7 +5,7 @@ import { apps } from '@/lib/apps';
 
 export const metadata: Metadata = {
   title: 'Links',
-  description: 'Get the App Deco Studio apps on the App Store: Söka, Classifier, Ceramispace, Sunwise, and Sift.',
+  description: 'Get the App Deco Studio apps on the App Store: Söka, Sift, Classifier, Sunwise, and Ceramispace.',
 };
 
 export default function LinksPage() {

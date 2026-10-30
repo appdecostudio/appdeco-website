@@ -15,18 +15,18 @@ export const apps: App[] = [
     iconSrc: '/images/soka-icon.png',
   },
   {
+    name: 'Sift: Swipe to Clean Photos',
+    description: 'Declutter your camera roll one swipe at a time: right to keep, left to bin.',
+    url: 'https://sift.appdeco.ca',
+    downloadUrl: 'https://sift.appdeco.ca/download',
+    iconSrc: '/images/sift-icon.png',
+  },
+  {
     name: 'Classifier: Collection Tracker',
     description: 'Digitize your collections and take them everywhere you go.',
     url: 'https://classifier.appdeco.ca',
     downloadUrl: 'https://classifier.appdeco.ca/download',
     iconSrc: '/images/classifier-icon.png',
-  },
-  {
-    name: "Ceramispace: Potter's Studio",
-    description: 'Bring your studio with you wherever you go, and take your practice to the next level.',
-    url: 'https://ceramispace.appdeco.ca',
-    downloadUrl: 'https://ceramispace.appdeco.ca/download',
-    iconSrc: '/images/ceramispace-icon.png',
   },
   {
     name: 'Sunwise: UV Index & Sunburn',
@@ -37,10 +37,10 @@ export const apps: App[] = [
     iconSrc: '/images/sunwise-icon.png',
   },
   {
-    name: 'Sift: Swipe to Clean Photos',
-    description: 'Declutter your camera roll one swipe at a time: right to keep, left to bin.',
-    url: 'https://sift.appdeco.ca',
-    downloadUrl: 'https://sift.appdeco.ca/download',
-    iconSrc: '/images/sift-icon.png',
+    name: "Ceramispace: Potter's Studio",
+    description: 'Bring your studio with you wherever you go, and take your practice to the next level.',
+    url: 'https://ceramispace.appdeco.ca',
+    downloadUrl: 'https://ceramispace.appdeco.ca/download',
+    iconSrc: '/images/ceramispace-icon.png',
   },
 ];
