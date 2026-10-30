@@ -59,6 +59,9 @@ export default function LinksPage() {
           <Link href="/" className="text-brand-cream/50 hover:text-brand-cream transition-colors">
             appdeco.ca
           </Link>
+          <a href="https://support.appdeco.ca" className="text-brand-cream/50 hover:text-brand-cream transition-colors">
+            Help &amp; support
+          </a>
           <a href="mailto:hello@appdeco.ca" className="text-brand-cream/50 hover:text-brand-cream transition-colors">
             hello@appdeco.ca
           </a>
