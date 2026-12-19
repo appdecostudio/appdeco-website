@@ -43,8 +43,7 @@ export const apps: App[] = [
     name: 'Sunwise: UV Index & Sunburn',
     description: 'Hourly and daily UV forecasts with a burn time for your skin, on iPhone, iPad and Apple Watch.',
     url: 'https://sunwise.appdeco.ca',
-    // sunwise.appdeco.ca has no /download redirect yet
-    downloadUrl: 'https://apps.apple.com/app/id6757288371',
+    downloadUrl: 'https://sunwise.appdeco.ca/download',
     iconSrc: '/images/sunwise-icon.png',
   },
   {
