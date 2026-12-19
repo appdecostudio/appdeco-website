@@ -92,6 +92,7 @@ export default function Home() {
                   description={app.description}
                   url={app.url}
                   iconSrc={app.iconSrc}
+                  links={app.links}
                 />
               ))}
             </div>

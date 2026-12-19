@@ -1,9 +1,16 @@
+export interface AppLink {
+  label: string;
+  url: string;
+}
+
 export interface App {
   name: string;
   description: string;
   url: string;
   downloadUrl: string;
   iconSrc: string;
+  /** Extra links shown on the app's home page card, beside the link to its site. */
+  links?: AppLink[];
 }
 
 export const apps: App[] = [
@@ -20,6 +27,10 @@ export const apps: App[] = [
     url: 'https://sift.appdeco.ca',
     downloadUrl: 'https://sift.appdeco.ca/download',
     iconSrc: '/images/sift-icon.png',
+    links: [
+      { label: 'Photo guides', url: 'https://sift.appdeco.ca/guides' },
+      { label: 'App Store', url: 'https://apps.apple.com/app/id6821441311' },
+    ],
   },
   {
     name: 'Classifier: Collection Tracker',
