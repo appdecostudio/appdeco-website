@@ -32,6 +32,16 @@ No test suite is configured yet.
 
 **Blog:** Posts are Markdown files in `content/posts/` with YAML frontmatter (`title`, `date`, `description`, `author`, `tags`). `lib/posts.ts` provides `getAllPosts()` and `getPostBySlug()` using `gray-matter`. Note: `gray-matter` parses YAML dates as `Date` objects — `toDateString()` in `lib/posts.ts` normalises them to `YYYY-MM-DD` strings. Blog posts render via `react-markdown` + `remark-gfm` + `rehype-raw`. Prose styling is via the `.blog-content` class in `globals.css`.
 
+**App list:** `public/apps.json` is served at `https://appdeco.ca/apps.json`, a machine-readable list of the studio's apps. It's separate from `lib/apps.ts`, which feeds the site's own pages, and Sunwise is left out of it on purpose. Each entry in `apps` has:
+- `id` — the app's bundle identifier, unique in the file
+- `name`
+- `subtitle` — one plain line in English on what the app does (not the App Store subtitle)
+- `localizedSubtitles` — that line in other languages, keyed by language code. When you change a `subtitle`, change its translations too
+- `iconURL` — `https://appdeco.ca/images/apps/<app>-<n>.png`
+- `appStoreID` — a number, not a string
+
+The icons are in `public/images/apps/`: the App Store icon at 192 × 192 px, square and opaque. When an icon changes, add it under the next number (`soka-2.png`), point `iconURL` at it and leave the old file in place, because an icon already downloaded from a URL isn't downloaded again. `scripts/check-apps-json.mjs`, which `scripts/verify.sh` runs, checks the file.
+
 **Styling:** Tailwind CSS v4 via PostCSS. Brand colors are defined in `@theme` in `app/globals.css`:
 - `brand-dark` (`#15130e`) — background
 - `brand-card` (`#1e1a10`) — card/section backgrounds

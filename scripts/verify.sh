@@ -17,6 +17,9 @@ npm ci --no-audit --no-fund
 step "Lint"
 npm run lint
 
+step "apps.json"
+node scripts/check-apps-json.mjs
+
 step "Build"
 npm run build
 
