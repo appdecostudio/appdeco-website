@@ -37,12 +37,26 @@ body {
   margin-bottom: 1rem;
 }
 
+.blog-content h2 {
+  font-size: 1.625rem;
+}
+
 .blog-content h3 {
   font-size: 1.375rem;
 }
 
 .blog-content p {
   margin: 1.25rem 0;
+}
+
+.blog-content ul {
+  list-style: disc;
+  margin: 1.25rem 0;
+  padding-left: 1.5rem;
+}
+
+.blog-content li {
+  margin: 0.5rem 0;
 }
 
 .blog-content a {
@@ -65,4 +79,39 @@ body {
   height: auto;
   border-radius: 0.5rem;
   margin: 1.5rem 0;
+}
+
+.blog-content .table-scroll {
+  overflow-x: auto;
+  margin: 1.5rem 0;
+}
+
+.blog-content table {
+  min-width: 44rem;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.blog-content th,
+.blog-content td {
+  padding: 0.625rem 0.75rem;
+  border-bottom: 1px solid rgba(152, 122, 43, 0.25);
+  text-align: left;
+  vertical-align: top;
+}
+
+.blog-content th,
+.blog-content td:first-child {
+  color: #f9eed3;
+  font-weight: 600;
+}
+
+/* Keeps the row's name in view while the table scrolls sideways on a phone. */
+.blog-content th:first-child,
+.blog-content td:first-child {
+  position: sticky;
+  left: 0;
+  min-width: 7.5rem;
+  background-color: #15130e;
 }

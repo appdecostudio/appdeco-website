@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: post.title,
     description: post.description,
+    alternates: { canonical: `/blog/${slug}` },
     openGraph: {
       title: post.title,
       description: post.description,
@@ -76,7 +77,17 @@ export default async function BlogPost({ params }: Props) {
           </header>
 
           <div className="blog-content">
-            <Markdown remarkPlugins={[remarkGfm]} rehypePlugins={[rehypeRaw]}>
+            <Markdown
+              remarkPlugins={[remarkGfm]}
+              rehypePlugins={[rehypeRaw]}
+              components={{
+                table: ({ children }) => (
+                  <div className="table-scroll" role="region" aria-label="Table" tabIndex={0}>
+                    <table>{children}</table>
+                  </div>
+                ),
+              }}
+            >
               {post.content}
             </Markdown>
           </div>
