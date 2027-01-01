@@ -39,6 +39,8 @@ export const metadata: Metadata = {
     apple: '/apple-touch-icon.png',
   },
   manifest: '/site.webmanifest',
+  // Keeps appdeco.ca verified in Google Search Console: removing it loses access.
+  verification: { google: 'ZWDWj5u-LoFhN7vZVk9vG7dJykCwkrKLdi7KAOvpJMY' },
 };
 
 export const viewport: Viewport = {
